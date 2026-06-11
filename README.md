@@ -62,6 +62,7 @@ The buzzer responded immediately when sensor readings exceeded predefined thresh
 https://youtu.be/6OvZXrAInAo
 
 # Author
+- Naufal Arya Pradipta 235150300111028
 - Adhitya Noer Effendi 235150307111024
 - Irham Dzaki Alfaruq 235150307111025
-- Naufal Arya Pradipta 235150300111028
+
