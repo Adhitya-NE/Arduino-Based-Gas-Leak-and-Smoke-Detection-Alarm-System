@@ -61,7 +61,7 @@ The buzzer responded immediately when sensor readings exceeded predefined thresh
 # Demonstration Video:
 https://youtu.be/6OvZXrAInAo
 
-# Author
+# Authors
 - Naufal Arya Pradipta 235150300111028
 - Adhitya Noer Effendi 235150307111024
 - Irham Dzaki Alfaruq 235150307111025
