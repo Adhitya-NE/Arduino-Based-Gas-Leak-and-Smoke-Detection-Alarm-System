@@ -25,6 +25,10 @@ Features
 | Jumper Wires | Component Connections |
 
 # System Architecture
+<img width="621" height="324" alt="image" src="https://github.com/user-attachments/assets/e9b149cd-1599-4fb8-bb99-1820508225a7" />
+
+# Flow Diagram
+<img width="579" height="666" alt="image" src="https://github.com/user-attachments/assets/d695bca1-1b3f-4344-8528-434ca47cb1a1" />
 
 # Detection Logic
 The system continuously reads analog values from both sensors:
@@ -56,3 +60,8 @@ The buzzer responded immediately when sensor readings exceeded predefined thresh
 
 # Demonstration Video:
 https://youtu.be/6OvZXrAInAo
+
+# Author
+- Adhitya Noer Effendi 235150307111024
+- Irham Dzaki Alfaruq 235150307111025
+- Naufal Arya Pradipta 235150300111028
